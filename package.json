@@ -1,0 +1,25 @@
+{
+  "name": "discord-abone-bot",
+  "version": "1.0.0",
+  "description": "Modern Discord Abone SS Doğrulama Botu",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "dependencies": {
+    "canvas": "^3.1.2",
+    "discord.js": "^14.21.0",
+    "dotenv": "^17.2.1",
+    "sharp": "^0.34.3",
+    "tesseract.js": "^6.0.1"
+  },
+  "keywords": [
+    "discord",
+    "bot",
+    "youtube",
+    "subscriber",
+    "ocr"
+  ],
+  "author": "Bolt Assistant"
+}
